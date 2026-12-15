@@ -1,0 +1,203 @@
+
+[
+    {
+        "id": "Q001",
+        "question": "What is Retrieval-Augmented Generation?",
+        "expected_answer": "RAG combines information retrieval with text generation.",
+        "relevant_sources": ["sample.txt"],
+        "answerable": true,
+        "category": "direct_factual"
+    },
+    {
+        "id": "Q002",
+        "question": "What are embeddings?",
+        "expected_answer": "Embeddings are numerical representations of text.",
+        "relevant_sources": ["embeddings_notes.txt", "sample.txt"],
+        "answerable": true,
+        "category": "direct_factual"
+    },
+    {
+        "id": "Q003",
+        "question": "What is chunking?",
+        "expected_answer": "Chunking splits large documents into smaller pieces.",
+        "relevant_sources": ["sample.txt"],
+        "answerable": true,
+        "category": "direct_factual"
+    },
+    {
+        "id": "Q004",
+        "question": "What does a retriever do in a RAG system?",
+        "expected_answer": "A retriever selects the most relevant chunks for a user's question.",
+        "relevant_sources": ["sample.txt"],
+        "answerable": true,
+        "category": "direct_factual"
+    },
+    {
+        "id": "Q005",
+        "question": "What does cosine similarity compare?",
+        "expected_answer": "Cosine similarity compares the directions of two vectors.",
+        "relevant_sources": ["embeddings_notes.txt"],
+        "answerable": true,
+        "category": "direct_factual"
+    },
+    {
+        "id": "Q006",
+        "question": "What type of numbers are contained in the vectors produced by an embedding model?",
+        "expected_answer": "Floating-point numbers.",
+        "relevant_sources": ["embeddings_notes.txt"],
+        "answerable": true,
+        "category": "direct_factual"
+    },
+    {
+        "id": "Q007",
+        "question": "What does a language model use to generate an answer in RAG?",
+        "expected_answer": "The language model uses the retrieved context to generate an answer.",
+        "relevant_sources": ["sample.txt"],
+        "answerable": true,
+        "category": "direct_factual"
+    },
+    {
+        "id": "Q008",
+        "question": "Where does a RAG system retrieve relevant information from?",
+        "expected_answer": "A knowledge base.",
+        "relevant_sources": ["sample.txt"],
+        "answerable": true,
+        "category": "direct_factual"
+    },
+    {
+        "id": "Q009",
+        "question": "Why are overlapping chunks useful?",
+        "expected_answer": "Overlapping chunks help preserve context between adjacent pieces.",
+        "relevant_sources": ["sample.txt"],
+        "answerable": true,
+        "category": "conceptual"
+    },
+    {
+        "id": "Q010",
+        "question": "How does an embedding model represent sentences or passages?",
+        "expected_answer": "It converts sentences or passages into vectors containing floating-point numbers.",
+        "relevant_sources": ["embeddings_notes.txt"],
+        "answerable": true,
+        "category": "conceptual"
+    },
+    {
+        "id": "Q011",
+        "question": "How are semantically similar texts positioned in vector space?",
+        "expected_answer": "Semantically similar texts tend to have vectors that are close together in vector space.",
+        "relevant_sources": ["embeddings_notes.txt"],
+        "answerable": true,
+        "category": "conceptual"
+    },
+    {
+        "id": "Q012",
+        "question": "How does similarity search find relevant information?",
+        "expected_answer": "Similarity search uses numerical vectors representing text to find relevant information.",
+        "relevant_sources": ["sample.txt"],
+        "answerable": true,
+        "category": "conceptual"
+    },
+    {
+        "id": "Q013",
+        "question": "How can cosine similarity help with document retrieval?",
+        "expected_answer": "Cosine similarity compares vector directions and can help rank documents by semantic relevance.",
+        "relevant_sources": ["embeddings_notes.txt"],
+        "answerable": true,
+        "category": "conceptual"
+    },
+    {
+        "id": "Q014",
+        "question": "What is chunking and why is chunk overlap useful?",
+        "expected_answer": "Chunking splits large documents into smaller pieces, while overlapping chunks help preserve context between adjacent pieces.",
+        "relevant_sources": ["sample.txt"],
+        "answerable": true,
+        "category": "multi_part"
+    },
+    {
+        "id": "Q015",
+        "question": "What are the roles of the retriever and language model in RAG?",
+        "expected_answer": "The retriever selects relevant chunks for the user's question, and the language model uses the retrieved context to generate an answer.",
+        "relevant_sources": ["sample.txt"],
+        "answerable": true,
+        "category": "multi_part"
+    },
+    {
+        "id": "Q016",
+        "question": "What are embeddings, what type of numbers do they contain, and how are they used in similarity search?",
+        "expected_answer": "Embeddings are numerical representations of text containing floating-point numbers. Similarity search uses these vectors to find relevant information.",
+        "relevant_sources": ["embeddings_notes.txt", "sample.txt"],
+        "answerable": true,
+        "category": "multi_part"
+    },
+    {
+        "id": "Q017",
+        "question": "What happens before answer generation in RAG, and how can cosine similarity help rank documents?",
+        "expected_answer": "A RAG system retrieves relevant information from a knowledge base before generating an answer. Cosine similarity compares vector directions and can help rank documents by semantic relevance.",
+        "relevant_sources": ["sample.txt", "embeddings_notes.txt"],
+        "answerable": true,
+        "category": "multi_part"
+    },
+    {
+        "id": "Q018",
+        "question": "Who invented embeddings and in which year?",
+        "expected_answer": null,
+        "relevant_sources": [],
+        "answerable": false,
+        "category": "related_unanswerable"
+    },
+    {
+        "id": "Q019",
+        "question": "Who developed the first RAG architecture?",
+        "expected_answer": null,
+        "relevant_sources": [],
+        "answerable": false,
+        "category": "related_unanswerable"
+    },
+    {
+        "id": "Q020",
+        "question": "What is the optimal chunk size and overlap for a RAG system?",
+        "expected_answer": null,
+        "relevant_sources": [],
+        "answerable": false,
+        "category": "related_unanswerable"
+    },
+    {
+        "id": "Q021",
+        "question": "What are embeddings and how many dimensions does the embedding model produce?",
+        "expected_answer": null,
+        "relevant_sources": [],
+        "answerable": false,
+        "category": "related_unanswerable"
+    },
+    {
+        "id": "Q022",
+        "question": "What is the capital of Japan?",
+        "expected_answer": null,
+        "relevant_sources": [],
+        "answerable": false,
+        "category": "unrelated_unanswerable"
+    },
+    {
+        "id": "Q023",
+        "question": "Who invented the telephone?",
+        "expected_answer": null,
+        "relevant_sources": [],
+        "answerable": false,
+        "category": "unrelated_unanswerable"
+    },
+    {
+        "id": "Q024",
+        "question": "What is the chemical formula of water?",
+        "expected_answer": null,
+        "relevant_sources": [],
+        "answerable": false,
+        "category": "unrelated_unanswerable"
+    },
+    {
+        "id": "Q025",
+        "question": "Which planet is the largest in the solar system?",
+        "expected_answer": null,
+        "relevant_sources": [],
+        "answerable": false,
+        "category": "unrelated_unanswerable"
+    }
+]

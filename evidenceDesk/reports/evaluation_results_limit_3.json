@@ -1,0 +1,93 @@
+[
+    {
+        "id": "Q001",
+        "question": "What is Retrieval-Augmented Generation?",
+        "category": "direct_factual",
+        "expected_answer": "RAG combines information retrieval with text generation.",
+        "generated_answer": "Retrieval‑Augmented Generation (RAG) is a method that combines information retrieval with text generation. A RAG system first retrieves relevant information from a knowledge base and then uses that retrieved context to generate an answer.",
+        "expected_answerable": true,
+        "actual_answerable": true,
+        "expected_sources": [
+            "sample.txt"
+        ],
+        "retrieved_sources": [
+            "sample.txt",
+            "embeddings_notes.txt"
+        ],
+        "retrieval_precision": 0.5,
+        "retrieval_recall": 1.0,
+        "evidence_correct": true,
+        "citation_valid": true,
+        "abstention_correct": null,
+        "correctness": 1.0,
+        "faithfulness": 1.0,
+        "correctness_reason": "The generated answer accurately states that RAG combines information retrieval with text generation, matching the expected answer.",
+        "faithfulness_reason": "All claims in the generated answer are directly supported by the retrieved evidence.",
+        "latency_seconds": 19.659,
+        "status": "success",
+        "error": null,
+        "evaluation_status": "success",
+        "evaluation_error": null
+    },
+    {
+        "id": "Q002",
+        "question": "What are embeddings?",
+        "category": "direct_factual",
+        "expected_answer": "Embeddings are numerical representations of text.",
+        "generated_answer": "Embeddings are numerical representations of text. An embedding model converts sentences or passages into vectors of floating‑point numbers, so that semantically similar text has vectors that are close together in vector space. These vectors are used for tasks such as similarity search and ranking documents by relevance.",
+        "expected_answerable": true,
+        "actual_answerable": true,
+        "expected_sources": [
+            "embeddings_notes.txt",
+            "sample.txt"
+        ],
+        "retrieved_sources": [
+            "embeddings_notes.txt",
+            "sample.txt"
+        ],
+        "retrieval_precision": 1.0,
+        "retrieval_recall": 1.0,
+        "evidence_correct": true,
+        "citation_valid": true,
+        "abstention_correct": null,
+        "correctness": 1.0,
+        "faithfulness": 1.0,
+        "correctness_reason": "The generated answer fully matches the expected definition of embeddings.",
+        "faithfulness_reason": "All claims in the answer are directly supported by the retrieved evidence.",
+        "latency_seconds": 5.278,
+        "status": "success",
+        "error": null,
+        "evaluation_status": "success",
+        "evaluation_error": null
+    },
+    {
+        "id": "Q003",
+        "question": "What is chunking?",
+        "category": "direct_factual",
+        "expected_answer": "Chunking splits large documents into smaller pieces.",
+        "generated_answer": "Chunking splits large documents into smaller pieces, and overlapping chunks help preserve context between adjacent pieces.",
+        "expected_answerable": true,
+        "actual_answerable": true,
+        "expected_sources": [
+            "sample.txt"
+        ],
+        "retrieved_sources": [
+            "sample.txt",
+            "embeddings_notes.txt"
+        ],
+        "retrieval_precision": 0.5,
+        "retrieval_recall": 1.0,
+        "evidence_correct": true,
+        "citation_valid": true,
+        "abstention_correct": null,
+        "correctness": 1.0,
+        "faithfulness": 1.0,
+        "correctness_reason": "The generated answer includes the expected definition and adds a correct, additional detail about overlapping chunks, so it is fully correct and complete.",
+        "faithfulness_reason": "Both statements in the generated answer are directly supported by the retrieved evidence.",
+        "latency_seconds": 2.15,
+        "status": "success",
+        "error": null,
+        "evaluation_status": "success",
+        "evaluation_error": null
+    }
+]

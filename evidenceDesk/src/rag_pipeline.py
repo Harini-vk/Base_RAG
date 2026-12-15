@@ -29,7 +29,7 @@ def answer_question(
     # 1. Retrieve candidate chunks
     retrieved_chunks = search_documents(question, top_k=top_k)
 
-    def insufficient_result(reason, chunks=None):
+    def insufficient_result(reason):
         return {
             "question": question,
             "answer": (
@@ -40,7 +40,9 @@ def answer_question(
             "retrieved_chunks": [],
             "retrieval_results": retrieved_chunks,
             "evidence_sufficient": False,
-            "evidence_reason": reason
+            "evidence_reason": reason,
+            "status": "insufficient_evidence",
+            "citations": [],
         }
 
     if not retrieved_chunks:
@@ -97,7 +99,8 @@ def answer_question(
     citations = build_citations(accepted_chunks)
 
 # 7. Validate citations against retrieved chunks
-    validate_citations(citations, accepted_chunks)
+    if not validate_citations(citations, accepted_chunks):
+        raise ValueError("Citation validation failed.")
 
 # 8. Build deduplicated document sources
     sources = build_sources(citations)
@@ -109,5 +112,6 @@ def answer_question(
     "retrieved_chunks": accepted_chunks,
     "retrieval_results": retrieved_chunks,
     "evidence_sufficient": True,
-    "evidence_reason": verification["reason"]
+    "evidence_reason": verification["reason"],
+    "status": "success",
     }
