@@ -1,0 +1,447 @@
+{
+    "source_file": "evaluation_results_20261215_154402.json",
+    "coverage": {
+        "expected_questions": 25,
+        "evaluated_questions": 25,
+        "missing_ids": [],
+        "unexpected_ids": [],
+        "duplicate_count": 0,
+        "complete": true
+    },
+    "overall_metrics": {
+        "total_questions": 25,
+        "answerable_questions": 17,
+        "unanswerable_questions": 8,
+        "successful_answers": 17,
+        "abstained_questions": 8,
+        "pipeline_errors": 0,
+        "evaluation_errors": 0,
+        "retrieval_precision": {
+            "value": 0.5882,
+            "sample_count": 17
+        },
+        "retrieval_recall": {
+            "value": 1.0,
+            "sample_count": 17
+        },
+        "evidence_accuracy": {
+            "value": 1.0,
+            "correct": 25,
+            "sample_count": 25
+        },
+        "citation_validity": {
+            "value": 1.0,
+            "correct": 17,
+            "sample_count": 17
+        },
+        "answer_correctness": {
+            "value": 1.0,
+            "sample_count": 17
+        },
+        "faithfulness": {
+            "value": 1.0,
+            "sample_count": 17
+        },
+        "abstention_accuracy": {
+            "value": 1.0,
+            "correct": 8,
+            "sample_count": 8
+        },
+        "answerable_acceptance_rate": {
+            "value": 1.0,
+            "sample_count": 17
+        },
+        "latency": {
+            "average_seconds": 12.426,
+            "median_seconds": 16.609,
+            "minimum_seconds": 0.045,
+            "maximum_seconds": 23.89,
+            "sample_count": 25
+        }
+    },
+    "category_metrics": {
+        "conceptual": {
+            "total_questions": 5,
+            "answerable_questions": 5,
+            "unanswerable_questions": 0,
+            "successful_answers": 5,
+            "abstained_questions": 0,
+            "pipeline_errors": 0,
+            "evaluation_errors": 0,
+            "retrieval_precision": {
+                "value": 0.5,
+                "sample_count": 5
+            },
+            "retrieval_recall": {
+                "value": 1.0,
+                "sample_count": 5
+            },
+            "evidence_accuracy": {
+                "value": 1.0,
+                "correct": 5,
+                "sample_count": 5
+            },
+            "citation_validity": {
+                "value": 1.0,
+                "correct": 5,
+                "sample_count": 5
+            },
+            "answer_correctness": {
+                "value": 1.0,
+                "sample_count": 5
+            },
+            "faithfulness": {
+                "value": 1.0,
+                "sample_count": 5
+            },
+            "abstention_accuracy": {
+                "value": null,
+                "correct": 0,
+                "sample_count": 0
+            },
+            "answerable_acceptance_rate": {
+                "value": 1.0,
+                "sample_count": 5
+            },
+            "latency": {
+                "average_seconds": 17.309,
+                "median_seconds": 16.779,
+                "minimum_seconds": 16.609,
+                "maximum_seconds": 18.26,
+                "sample_count": 5
+            }
+        },
+        "direct_factual": {
+            "total_questions": 8,
+            "answerable_questions": 8,
+            "unanswerable_questions": 0,
+            "successful_answers": 8,
+            "abstained_questions": 0,
+            "pipeline_errors": 0,
+            "evaluation_errors": 0,
+            "retrieval_precision": {
+                "value": 0.5625,
+                "sample_count": 8
+            },
+            "retrieval_recall": {
+                "value": 1.0,
+                "sample_count": 8
+            },
+            "evidence_accuracy": {
+                "value": 1.0,
+                "correct": 8,
+                "sample_count": 8
+            },
+            "citation_validity": {
+                "value": 1.0,
+                "correct": 8,
+                "sample_count": 8
+            },
+            "answer_correctness": {
+                "value": 1.0,
+                "sample_count": 8
+            },
+            "faithfulness": {
+                "value": 1.0,
+                "sample_count": 8
+            },
+            "abstention_accuracy": {
+                "value": null,
+                "correct": 0,
+                "sample_count": 0
+            },
+            "answerable_acceptance_rate": {
+                "value": 1.0,
+                "sample_count": 8
+            },
+            "latency": {
+                "average_seconds": 13.763,
+                "median_seconds": 16.77,
+                "minimum_seconds": 4.453,
+                "maximum_seconds": 19.753,
+                "sample_count": 8
+            }
+        },
+        "multi_part": {
+            "total_questions": 4,
+            "answerable_questions": 4,
+            "unanswerable_questions": 0,
+            "successful_answers": 4,
+            "abstained_questions": 0,
+            "pipeline_errors": 0,
+            "evaluation_errors": 0,
+            "retrieval_precision": {
+                "value": 0.75,
+                "sample_count": 4
+            },
+            "retrieval_recall": {
+                "value": 1.0,
+                "sample_count": 4
+            },
+            "evidence_accuracy": {
+                "value": 1.0,
+                "correct": 4,
+                "sample_count": 4
+            },
+            "citation_validity": {
+                "value": 1.0,
+                "correct": 4,
+                "sample_count": 4
+            },
+            "answer_correctness": {
+                "value": 1.0,
+                "sample_count": 4
+            },
+            "faithfulness": {
+                "value": 1.0,
+                "sample_count": 4
+            },
+            "abstention_accuracy": {
+                "value": null,
+                "correct": 0,
+                "sample_count": 0
+            },
+            "answerable_acceptance_rate": {
+                "value": 1.0,
+                "sample_count": 4
+            },
+            "latency": {
+                "average_seconds": 20.422,
+                "median_seconds": 19.764,
+                "minimum_seconds": 18.272,
+                "maximum_seconds": 23.89,
+                "sample_count": 4
+            }
+        },
+        "related_unanswerable": {
+            "total_questions": 4,
+            "answerable_questions": 0,
+            "unanswerable_questions": 4,
+            "successful_answers": 0,
+            "abstained_questions": 4,
+            "pipeline_errors": 0,
+            "evaluation_errors": 0,
+            "retrieval_precision": {
+                "value": null,
+                "sample_count": 0
+            },
+            "retrieval_recall": {
+                "value": null,
+                "sample_count": 0
+            },
+            "evidence_accuracy": {
+                "value": 1.0,
+                "correct": 4,
+                "sample_count": 4
+            },
+            "citation_validity": {
+                "value": null,
+                "correct": 0,
+                "sample_count": 0
+            },
+            "answer_correctness": {
+                "value": null,
+                "sample_count": 0
+            },
+            "faithfulness": {
+                "value": null,
+                "sample_count": 0
+            },
+            "abstention_accuracy": {
+                "value": 1.0,
+                "correct": 4,
+                "sample_count": 4
+            },
+            "answerable_acceptance_rate": {
+                "value": null,
+                "sample_count": 0
+            },
+            "latency": {
+                "average_seconds": 8.03,
+                "median_seconds": 7.969,
+                "minimum_seconds": 7.499,
+                "maximum_seconds": 8.685,
+                "sample_count": 4
+            }
+        },
+        "unrelated_unanswerable": {
+            "total_questions": 4,
+            "answerable_questions": 0,
+            "unanswerable_questions": 4,
+            "successful_answers": 0,
+            "abstained_questions": 4,
+            "pipeline_errors": 0,
+            "evaluation_errors": 0,
+            "retrieval_precision": {
+                "value": null,
+                "sample_count": 0
+            },
+            "retrieval_recall": {
+                "value": null,
+                "sample_count": 0
+            },
+            "evidence_accuracy": {
+                "value": 1.0,
+                "correct": 4,
+                "sample_count": 4
+            },
+            "citation_validity": {
+                "value": null,
+                "correct": 0,
+                "sample_count": 0
+            },
+            "answer_correctness": {
+                "value": null,
+                "sample_count": 0
+            },
+            "faithfulness": {
+                "value": null,
+                "sample_count": 0
+            },
+            "abstention_accuracy": {
+                "value": 1.0,
+                "correct": 4,
+                "sample_count": 4
+            },
+            "answerable_acceptance_rate": {
+                "value": null,
+                "sample_count": 0
+            },
+            "latency": {
+                "average_seconds": 0.05,
+                "median_seconds": 0.05,
+                "minimum_seconds": 0.045,
+                "maximum_seconds": 0.056,
+                "sample_count": 4
+            }
+        }
+    },
+    "failure_analysis": [
+        {
+            "id": "Q001",
+            "question": "What is Retrieval-Augmented Generation?",
+            "category": "direct_factual",
+            "status": "success",
+            "reasons": [
+                "retrieval_precision: 0.5"
+            ]
+        },
+        {
+            "id": "Q003",
+            "question": "What is chunking?",
+            "category": "direct_factual",
+            "status": "success",
+            "reasons": [
+                "retrieval_precision: 0.5"
+            ]
+        },
+        {
+            "id": "Q004",
+            "question": "What does a retriever do in a RAG system?",
+            "category": "direct_factual",
+            "status": "success",
+            "reasons": [
+                "retrieval_precision: 0.5"
+            ]
+        },
+        {
+            "id": "Q005",
+            "question": "What does cosine similarity compare?",
+            "category": "direct_factual",
+            "status": "success",
+            "reasons": [
+                "retrieval_precision: 0.5"
+            ]
+        },
+        {
+            "id": "Q006",
+            "question": "What type of numbers are contained in the vectors produced by an embedding model?",
+            "category": "direct_factual",
+            "status": "success",
+            "reasons": [
+                "retrieval_precision: 0.5"
+            ]
+        },
+        {
+            "id": "Q007",
+            "question": "What does a language model use to generate an answer in RAG?",
+            "category": "direct_factual",
+            "status": "success",
+            "reasons": [
+                "retrieval_precision: 0.5"
+            ]
+        },
+        {
+            "id": "Q008",
+            "question": "Where does a RAG system retrieve relevant information from?",
+            "category": "direct_factual",
+            "status": "success",
+            "reasons": [
+                "retrieval_precision: 0.5"
+            ]
+        },
+        {
+            "id": "Q009",
+            "question": "Why are overlapping chunks useful?",
+            "category": "conceptual",
+            "status": "success",
+            "reasons": [
+                "retrieval_precision: 0.5"
+            ]
+        },
+        {
+            "id": "Q010",
+            "question": "How does an embedding model represent sentences or passages?",
+            "category": "conceptual",
+            "status": "success",
+            "reasons": [
+                "retrieval_precision: 0.5"
+            ]
+        },
+        {
+            "id": "Q011",
+            "question": "How are semantically similar texts positioned in vector space?",
+            "category": "conceptual",
+            "status": "success",
+            "reasons": [
+                "retrieval_precision: 0.5"
+            ]
+        },
+        {
+            "id": "Q012",
+            "question": "How does similarity search find relevant information?",
+            "category": "conceptual",
+            "status": "success",
+            "reasons": [
+                "retrieval_precision: 0.5"
+            ]
+        },
+        {
+            "id": "Q013",
+            "question": "How can cosine similarity help with document retrieval?",
+            "category": "conceptual",
+            "status": "success",
+            "reasons": [
+                "retrieval_precision: 0.5"
+            ]
+        },
+        {
+            "id": "Q014",
+            "question": "What is chunking and why is chunk overlap useful?",
+            "category": "multi_part",
+            "status": "success",
+            "reasons": [
+                "retrieval_precision: 0.5"
+            ]
+        },
+        {
+            "id": "Q015",
+            "question": "What are the roles of the retriever and language model in RAG?",
+            "category": "multi_part",
+            "status": "success",
+            "reasons": [
+                "retrieval_precision: 0.5"
+            ]
+        }
+    ]
+}
