@@ -38,3 +38,6 @@ chroma_db_backup_*/
 # Temporary evaluation backups
 reports/*.backup.json
 reports/evaluation_results_limit_*.json
+
+*.backup.json
+evidenceDesk/reports/evaluation_results_limit_*.json
