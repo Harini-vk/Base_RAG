@@ -1,0 +1,24 @@
+
+{
+    "project": "EvidenceDesk",
+    "experiment": "original_baseline",
+    "document_count": 2,
+    "evaluation_questions": 25,
+    "configuration": {
+        "embedding_model": "all-MiniLM-L6-v2",
+        "distance_metric": "cosine",
+        "top_k": 3,
+        "chunk_size_words": 80,
+        "chunk_overlap_words": 15,
+        "distance_threshold": 1.5
+    },
+    "metrics": {
+        "retrieval_precision": 0.5882,
+        "retrieval_recall": 1.0,
+        "evidence_accuracy": 1.0,
+        "citation_validity": 1.0,
+        "answer_correctness": 1.0,
+        "faithfulness": 1.0,
+        "abstention_accuracy": 1.0
+    }
+}

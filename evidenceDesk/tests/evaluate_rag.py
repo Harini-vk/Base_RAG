@@ -1,11 +1,10 @@
-
 import argparse
 import json
 import time
 from datetime import datetime
 from pathlib import Path
 
-from src.rag_pipeline import answer_question
+from src.rag_pipeline import answer_question, EVIDENCE_DISTANCE_THRESHOLD
 
 from src.evaluation import (
     retrieval_precision,
@@ -69,6 +68,15 @@ def evaluate_question(test_case):
         test_case["relevant_sources"]
     )
 
+    accepted_chunks = [chunk for chunk in retrieval_results
+                       if chunk["distance"] <= EVIDENCE_DISTANCE_THRESHOLD]
+    filtered_precision = retrieval_precision(
+        accepted_chunks, test_case["relevant_sources"]
+    )
+    filtered_recall = retrieval_recall(
+        accepted_chunks, test_case["relevant_sources"]
+    )
+
     evidence_correct = evaluate_evidence(
         expected_answerable,
         actual_answerable
@@ -128,6 +136,10 @@ def evaluate_question(test_case):
 
         "retrieval_precision": precision,
         "retrieval_recall": recall,
+        "raw_retrieval_precision": precision,
+        "raw_retrieval_recall": recall,
+        "filtered_retrieval_precision": filtered_precision,
+        "filtered_retrieval_recall": filtered_recall,
 
         "evidence_correct": evidence_correct,
         "citation_valid": citation_valid,
@@ -159,7 +171,9 @@ def save_results(results, filename):
 
     output_path = REPORT_DIR / filename
 
-    with open(output_path, "w", encoding="utf-8") as file:
+    temporary_path = output_path.with_suffix(".json.tmp")
+
+    with open(temporary_path, "w", encoding="utf-8") as file:
 
         json.dump(
             results,
@@ -168,10 +182,11 @@ def save_results(results, filename):
             ensure_ascii=False
         )
 
+    temporary_path.replace(output_path)
     return output_path
 
 
-def run_evaluation(limit=None):
+def run_evaluation(limit=None, resume=None):
 
     dataset = load_dataset()
 
@@ -188,10 +203,45 @@ def run_evaluation(limit=None):
         else f"evaluation_results_limit_{limit}_{timestamp}.json"
     )
 
+    if resume is not None:
+        resume = Path(resume).resolve()
+        if not resume.is_file():
+            raise FileNotFoundError(resume)
+        with resume.open(encoding="utf-8") as file:
+            saved = json.load(file)
+        if not isinstance(saved, list):
+            raise ValueError("Checkpoint must contain a list.")
+        expected = {case["id"]: case for case in dataset}
+        seen = set()
+        for row in saved:
+            case = expected.get(row["id"])
+            if case is None or row["id"] in seen:
+                raise ValueError("Unexpected or duplicate checkpoint ID.")
+            seen.add(row["id"])
+            for old, new in (
+                ("question", "question"),
+                ("expected_answer", "expected_answer"),
+                ("expected_sources", "relevant_sources"),
+                ("expected_answerable", "answerable"),
+                ("category", "category"),
+            ):
+                if row.get(old) != case[new]:
+                    raise ValueError(f"Dataset changed for {row['id']}.")
+            if row.get("status") in ("success", "insufficient_evidence") and row.get("evaluation_status") in ("success", "not_applicable"):
+                results.append(row)
+        filename = resume
+        print(f"Resuming: {len(results)} completed questions preserved.")
+
+    completed_ids = {row["id"] for row in results}
+    order = {case["id"]: i for i, case in enumerate(dataset)}
+
     print("\n========== EVIDENCEDESK EVALUATION ==========")
     print(f"Total questions: {len(dataset)}")
 
     for index, test_case in enumerate(dataset, start=1):
+
+        if test_case["id"] in completed_ids:
+            continue
 
         print("\n" + "=" * 60)
 
@@ -203,6 +253,7 @@ def run_evaluation(limit=None):
         result = evaluate_question(test_case)
 
         results.append(result)
+        results.sort(key=lambda row: order[row["id"]])
 
         # Save after every question.
         save_results(results, filename)
@@ -287,9 +338,11 @@ if __name__ == "__main__":
         help="Limit the number of evaluation questions."
     )
 
+    parser.add_argument("--resume", type=Path, default=None)
+
     args = parser.parse_args()
 
     if args.limit is not None and args.limit < 1:
         parser.error("--limit must be greater than zero.")
 
-    run_evaluation(limit=args.limit)
+    run_evaluation(limit=args.limit, resume=args.resume)

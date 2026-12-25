@@ -30,3 +30,11 @@ Thumbs.db
 
 # Logs
 *.log
+
+
+# Local database backups
+chroma_db_backup_*/
+
+# Temporary evaluation backups
+reports/*.backup.json
+reports/evaluation_results_limit_*.json

@@ -1,10 +1,11 @@
-
 [
     {
         "id": "Q001",
         "question": "What is Retrieval-Augmented Generation?",
         "expected_answer": "RAG combines information retrieval with text generation.",
-        "relevant_sources": ["sample.txt"],
+        "relevant_sources": [
+            "sample.txt"
+        ],
         "answerable": true,
         "category": "direct_factual"
     },
@@ -12,7 +13,10 @@
         "id": "Q002",
         "question": "What are embeddings?",
         "expected_answer": "Embeddings are numerical representations of text.",
-        "relevant_sources": ["embeddings_notes.txt", "sample.txt"],
+        "relevant_sources": [
+            "embeddings_notes.txt",
+            "sample.txt"
+        ],
         "answerable": true,
         "category": "direct_factual"
     },
@@ -20,7 +24,9 @@
         "id": "Q003",
         "question": "What is chunking?",
         "expected_answer": "Chunking splits large documents into smaller pieces.",
-        "relevant_sources": ["sample.txt"],
+        "relevant_sources": [
+            "sample.txt"
+        ],
         "answerable": true,
         "category": "direct_factual"
     },
@@ -28,7 +34,9 @@
         "id": "Q004",
         "question": "What does a retriever do in a RAG system?",
         "expected_answer": "A retriever selects the most relevant chunks for a user's question.",
-        "relevant_sources": ["sample.txt"],
+        "relevant_sources": [
+            "sample.txt"
+        ],
         "answerable": true,
         "category": "direct_factual"
     },
@@ -36,7 +44,9 @@
         "id": "Q005",
         "question": "What does cosine similarity compare?",
         "expected_answer": "Cosine similarity compares the directions of two vectors.",
-        "relevant_sources": ["embeddings_notes.txt"],
+        "relevant_sources": [
+            "embeddings_notes.txt"
+        ],
         "answerable": true,
         "category": "direct_factual"
     },
@@ -44,7 +54,9 @@
         "id": "Q006",
         "question": "What type of numbers are contained in the vectors produced by an embedding model?",
         "expected_answer": "Floating-point numbers.",
-        "relevant_sources": ["embeddings_notes.txt"],
+        "relevant_sources": [
+            "embeddings_notes.txt"
+        ],
         "answerable": true,
         "category": "direct_factual"
     },
@@ -52,7 +64,9 @@
         "id": "Q007",
         "question": "What does a language model use to generate an answer in RAG?",
         "expected_answer": "The language model uses the retrieved context to generate an answer.",
-        "relevant_sources": ["sample.txt"],
+        "relevant_sources": [
+            "sample.txt"
+        ],
         "answerable": true,
         "category": "direct_factual"
     },
@@ -60,7 +74,9 @@
         "id": "Q008",
         "question": "Where does a RAG system retrieve relevant information from?",
         "expected_answer": "A knowledge base.",
-        "relevant_sources": ["sample.txt"],
+        "relevant_sources": [
+            "sample.txt"
+        ],
         "answerable": true,
         "category": "direct_factual"
     },
@@ -68,7 +84,9 @@
         "id": "Q009",
         "question": "Why are overlapping chunks useful?",
         "expected_answer": "Overlapping chunks help preserve context between adjacent pieces.",
-        "relevant_sources": ["sample.txt"],
+        "relevant_sources": [
+            "sample.txt"
+        ],
         "answerable": true,
         "category": "conceptual"
     },
@@ -76,7 +94,9 @@
         "id": "Q010",
         "question": "How does an embedding model represent sentences or passages?",
         "expected_answer": "It converts sentences or passages into vectors containing floating-point numbers.",
-        "relevant_sources": ["embeddings_notes.txt"],
+        "relevant_sources": [
+            "embeddings_notes.txt"
+        ],
         "answerable": true,
         "category": "conceptual"
     },
@@ -84,7 +104,9 @@
         "id": "Q011",
         "question": "How are semantically similar texts positioned in vector space?",
         "expected_answer": "Semantically similar texts tend to have vectors that are close together in vector space.",
-        "relevant_sources": ["embeddings_notes.txt"],
+        "relevant_sources": [
+            "embeddings_notes.txt"
+        ],
         "answerable": true,
         "category": "conceptual"
     },
@@ -92,7 +114,9 @@
         "id": "Q012",
         "question": "How does similarity search find relevant information?",
         "expected_answer": "Similarity search uses numerical vectors representing text to find relevant information.",
-        "relevant_sources": ["sample.txt"],
+        "relevant_sources": [
+            "sample.txt"
+        ],
         "answerable": true,
         "category": "conceptual"
     },
@@ -100,7 +124,9 @@
         "id": "Q013",
         "question": "How can cosine similarity help with document retrieval?",
         "expected_answer": "Cosine similarity compares vector directions and can help rank documents by semantic relevance.",
-        "relevant_sources": ["embeddings_notes.txt"],
+        "relevant_sources": [
+            "embeddings_notes.txt"
+        ],
         "answerable": true,
         "category": "conceptual"
     },
@@ -108,7 +134,9 @@
         "id": "Q014",
         "question": "What is chunking and why is chunk overlap useful?",
         "expected_answer": "Chunking splits large documents into smaller pieces, while overlapping chunks help preserve context between adjacent pieces.",
-        "relevant_sources": ["sample.txt"],
+        "relevant_sources": [
+            "sample.txt"
+        ],
         "answerable": true,
         "category": "multi_part"
     },
@@ -116,7 +144,9 @@
         "id": "Q015",
         "question": "What are the roles of the retriever and language model in RAG?",
         "expected_answer": "The retriever selects relevant chunks for the user's question, and the language model uses the retrieved context to generate an answer.",
-        "relevant_sources": ["sample.txt"],
+        "relevant_sources": [
+            "sample.txt"
+        ],
         "answerable": true,
         "category": "multi_part"
     },
@@ -124,7 +154,10 @@
         "id": "Q016",
         "question": "What are embeddings, what type of numbers do they contain, and how are they used in similarity search?",
         "expected_answer": "Embeddings are numerical representations of text containing floating-point numbers. Similarity search uses these vectors to find relevant information.",
-        "relevant_sources": ["embeddings_notes.txt", "sample.txt"],
+        "relevant_sources": [
+            "embeddings_notes.txt",
+            "sample.txt"
+        ],
         "answerable": true,
         "category": "multi_part"
     },
@@ -132,7 +165,10 @@
         "id": "Q017",
         "question": "What happens before answer generation in RAG, and how can cosine similarity help rank documents?",
         "expected_answer": "A RAG system retrieves relevant information from a knowledge base before generating an answer. Cosine similarity compares vector directions and can help rank documents by semantic relevance.",
-        "relevant_sources": ["sample.txt", "embeddings_notes.txt"],
+        "relevant_sources": [
+            "sample.txt",
+            "embeddings_notes.txt"
+        ],
         "answerable": true,
         "category": "multi_part"
     },
@@ -195,6 +231,243 @@
     {
         "id": "Q025",
         "question": "Which planet is the largest in the solar system?",
+        "expected_answer": null,
+        "relevant_sources": [],
+        "answerable": false,
+        "category": "unrelated_unanswerable"
+    },
+    {
+        "id": "Q026",
+        "question": "What does an upsert do during indexing?",
+        "expected_answer": "It inserts a missing record or updates a record with an existing identifier.",
+        "relevant_sources": [
+            "index_lifecycle.txt"
+        ],
+        "answerable": true,
+        "category": "direct_factual"
+    },
+    {
+        "id": "Q027",
+        "question": "How do pre-filtering and post-filtering differ?",
+        "expected_answer": "Pre-filtering restricts candidates before ranking; post-filtering removes candidates after ranking.",
+        "relevant_sources": [
+            "metadata_filters.txt"
+        ],
+        "answerable": true,
+        "category": "conceptual"
+    },
+    {
+        "id": "Q028",
+        "question": "Which ranking approach is particularly useful for exact product codes?",
+        "expected_answer": "Lexical ranking.",
+        "relevant_sources": [
+            "hybrid_search.txt"
+        ],
+        "answerable": true,
+        "category": "direct_factual"
+    },
+    {
+        "id": "Q029",
+        "question": "Does reciprocal rank fusion require comparable original ranking scores?",
+        "expected_answer": "No, it combines contributions based on ranks rather than requiring a common score scale.",
+        "relevant_sources": [
+            "hybrid_search.txt"
+        ],
+        "answerable": true,
+        "category": "conceptual"
+    },
+    {
+        "id": "Q030",
+        "question": "How does a cross-encoder estimate relevance?",
+        "expected_answer": "It jointly processes a query and a candidate passage.",
+        "relevant_sources": [
+            "reranking.txt"
+        ],
+        "answerable": true,
+        "category": "direct_factual"
+    },
+    {
+        "id": "Q031",
+        "question": "Why can a reranker not recover a passage missing from its initial candidates?",
+        "expected_answer": "It only processes the candidate set it receives.",
+        "relevant_sources": [
+            "reranking.txt"
+        ],
+        "answerable": true,
+        "category": "conceptual"
+    },
+    {
+        "id": "Q032",
+        "question": "What is multi-query retrieval?",
+        "expected_answer": "It issues several query reformulations and merges their candidate lists.",
+        "relevant_sources": [
+            "query_rewriting.txt"
+        ],
+        "answerable": true,
+        "category": "direct_factual"
+    },
+    {
+        "id": "Q033",
+        "question": "How does structural citation validation differ from semantic citation verification?",
+        "expected_answer": "Structural validation checks that the referenced record exists; semantic verification checks whether the passage supports the claim.",
+        "relevant_sources": [
+            "citation_tracking.txt"
+        ],
+        "answerable": true,
+        "category": "multi_part"
+    },
+    {
+        "id": "Q034",
+        "question": "What is an indirect prompt injection?",
+        "expected_answer": "External source content attempts to redirect the model behavior.",
+        "relevant_sources": [
+            "prompt_security.txt"
+        ],
+        "answerable": true,
+        "category": "direct_factual"
+    },
+    {
+        "id": "Q035",
+        "question": "Why is jitter added to retry delays?",
+        "expected_answer": "To reduce synchronized retry traffic.",
+        "relevant_sources": [
+            "api_reliability.txt"
+        ],
+        "answerable": true,
+        "category": "conceptual"
+    },
+    {
+        "id": "Q036",
+        "question": "What should an embedding cache key include to avoid mixing models?",
+        "expected_answer": "Input content and model identity.",
+        "relevant_sources": [
+            "cache_design.txt"
+        ],
+        "answerable": true,
+        "category": "direct_factual"
+    },
+    {
+        "id": "Q037",
+        "question": "What does mean reciprocal rank reward?",
+        "expected_answer": "Placing the first relevant result near the beginning of a ranked list.",
+        "relevant_sources": [
+            "evaluation_metrics.txt"
+        ],
+        "answerable": true,
+        "category": "direct_factual"
+    },
+    {
+        "id": "Q038",
+        "question": "Why should a held-out test set not be used to select settings?",
+        "expected_answer": "Doing so makes the final assessment less independent.",
+        "relevant_sources": [
+            "benchmark_design.txt"
+        ],
+        "answerable": true,
+        "category": "conceptual"
+    },
+    {
+        "id": "Q039",
+        "question": "What connects events belonging to the same request across components?",
+        "expected_answer": "A trace identifier.",
+        "relevant_sources": [
+            "observability.txt"
+        ],
+        "answerable": true,
+        "category": "direct_factual"
+    },
+    {
+        "id": "Q040",
+        "question": "What does an index version manifest record?",
+        "expected_answer": "The files, model identity, and processing settings used to build the version.",
+        "relevant_sources": [
+            "index_versioning.txt"
+        ],
+        "answerable": true,
+        "category": "direct_factual"
+    },
+    {
+        "id": "Q041",
+        "question": "What does a deny-by-default access policy mean?",
+        "expected_answer": "Access is rejected unless an explicit permission allows it.",
+        "relevant_sources": [
+            "access_control.txt"
+        ],
+        "answerable": true,
+        "category": "direct_factual"
+    },
+    {
+        "id": "Q042",
+        "question": "What is evidence packing?",
+        "expected_answer": "Selecting and organizing passages within the available context budget.",
+        "relevant_sources": [
+            "context_budget.txt"
+        ],
+        "answerable": true,
+        "category": "direct_factual"
+    },
+    {
+        "id": "Q043",
+        "question": "What operation handles documents deleted from disk, and what enables rollback after a poor index update?",
+        "expected_answer": "Reconciliation handles deleted documents; retaining the previous index version enables rollback.",
+        "relevant_sources": [
+            "index_lifecycle.txt",
+            "index_versioning.txt"
+        ],
+        "answerable": true,
+        "category": "multi_part"
+    },
+    {
+        "id": "Q044",
+        "question": "What exact maximum number of retries is recommended for every API?",
+        "expected_answer": null,
+        "relevant_sources": [],
+        "answerable": false,
+        "category": "related_unanswerable"
+    },
+    {
+        "id": "Q045",
+        "question": "What is the exact formula and constant used by reciprocal rank fusion?",
+        "expected_answer": null,
+        "relevant_sources": [],
+        "answerable": false,
+        "category": "related_unanswerable"
+    },
+    {
+        "id": "Q046",
+        "question": "What is the measured cache hit rate of EvidenceDesk in production?",
+        "expected_answer": null,
+        "relevant_sources": [],
+        "answerable": false,
+        "category": "related_unanswerable"
+    },
+    {
+        "id": "Q047",
+        "question": "Which cross-encoder checkpoint achieved the highest benchmark score?",
+        "expected_answer": null,
+        "relevant_sources": [],
+        "answerable": false,
+        "category": "related_unanswerable"
+    },
+    {
+        "id": "Q048",
+        "question": "What is the population of Brazil?",
+        "expected_answer": null,
+        "relevant_sources": [],
+        "answerable": false,
+        "category": "unrelated_unanswerable"
+    },
+    {
+        "id": "Q049",
+        "question": "Who painted the Mona Lisa?",
+        "expected_answer": null,
+        "relevant_sources": [],
+        "answerable": false,
+        "category": "unrelated_unanswerable"
+    },
+    {
+        "id": "Q050",
+        "question": "What is the boiling point of mercury?",
         "expected_answer": null,
         "relevant_sources": [],
         "answerable": false,

@@ -45,7 +45,7 @@ if not EMBEDDING_MODEL_NAME:
 
 
 # Chunking defaults (measured in words)
-CHUNK_SIZE = get_int_env("RAG_CHUNK_SIZE", 80)
+CHUNK_SIZE = get_int_env("RAG_CHUNK_SIZE", 40)
 CHUNK_OVERLAP = get_int_env("RAG_CHUNK_OVERLAP", 15)
 
 if CHUNK_SIZE <= 0:
@@ -59,7 +59,7 @@ if not 0 <= CHUNK_OVERLAP < CHUNK_SIZE:
 
 # Evidence sufficiency
 EVIDENCE_DISTANCE_THRESHOLD = float(
-    os.getenv("RAG_EVIDENCE_DISTANCE_THRESHOLD", "1.50")
+    os.getenv("RAG_EVIDENCE_DISTANCE_THRESHOLD", "0.90")
 )
 
 if not 0 <= EVIDENCE_DISTANCE_THRESHOLD <= 2:
